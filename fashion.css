@@ -1,0 +1,372 @@
+
+.fashion-banner {
+    height: 450px;
+    width: 100%;
+
+    background-image: url("https://cdn.pixabay.com/photo/2015/12/06/09/15/maple-1079235_1280.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    padding-left: 70px;
+    box-sizing: border-box;
+}
+
+.banner-content {
+    max-width: 500px;
+    color: white;
+}
+
+.banner-content h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.banner-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.banner-content a {
+    display: inline-block;
+    background-color: white;
+    color: black;
+
+    padding: 12px 30px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.banner-content a:hover {
+    background-color: black;
+    color: white;
+}
+
+.fashion-categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.category {
+    flex: 1;
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    color: white;
+}
+.mens {
+    background-image: url("https://play-lh.googleusercontent.com/bbI_Trh9v-VyDXY2iARJ4uFJ3i7uTBCzQEqGKSyShp_1CdLFdNG0p-7FFXdApB5MvIuJgtPG8Jjtuq0vAc1fh68");
+}
+
+.womens {
+    background-image: url("https://cms.platform.next/cms2/content/v3/assets/blt4d9f8033b6239a77/blt6a67a9a3461f36d0/69db428b355068182bbdb88e/1467366.jpg");
+}
+
+.kids {
+    background-image: url("https://m.media-amazon.com/images/I/612rupK8TQL._AC_UY1100_.jpg");
+}
+
+.category h2 {
+    font-size: 30px;
+}
+
+.category p {
+    font-size: 16px;
+}
+
+.category a {
+    background-color: white;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.category a:hover {
+    background-color: black;
+    color: white;
+}
+
+
+
+/* Men's Section */
+
+.mens-section {
+    padding: 40px;
+    background-color: #f8f8f8;
+}
+
+.mens-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.mens-heading h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.mens-heading p {
+    font-size: 16px;
+}
+
+/* Grid for Men's Cards */
+
+.mens-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Flexbox inside each Card */
+
+.mens-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: white;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.mens-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.mens-card h3 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.mens-card p {
+    font-size: 14px;
+}
+
+.mens-card a {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.mens-card a:hover {
+    background-color: #555;
+}
+
+
+
+/* Women's Section */
+
+.womens-section {
+    padding: 40px;
+    background-color: #fff8f8;
+}
+
+.womens-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.womens-heading h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.womens-heading p {
+    font-size: 16px;
+}
+
+/* Grid Layout */
+
+.womens-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Flexbox Inside Cards */
+
+.womens-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: white;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.womens-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.womens-card h3 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.womens-card p {
+    font-size: 14px;
+}
+
+.womens-card a {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.womens-card a:hover {
+    background-color: #555;
+}
+
+
+
+/* Kids' Section */
+
+.kids-section {
+    padding: 40px;
+    background-color: #f5f9ff;
+}
+
+.kids-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.kids-heading h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.kids-heading p {
+    font-size: 16px;
+}
+
+/* Grid Layout */
+
+.kids-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Flexbox Inside Cards */
+
+.kids-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: white;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.kids-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.kids-card h3 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.kids-card p {
+    font-size: 14px;
+}
+
+.kids-card a {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.kids-card a:hover {
+    background-color: #555;
+}
+
+
+
+/* Lifestyle Banner */
+
+.lifestyle-banner {
+    height: 300px;
+    width: 100%;
+
+    background-image: url("https://www.shutterstock.com/image-vector/fashion-accessories-word-concepts-banner-260nw-1215662854.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.lifestyle-content {
+    max-width: 600px;
+    color: white;
+}
+
+.lifestyle-content h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.lifestyle-content p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.lifestyle-content a {
+    display: inline-block;
+
+    background-color: white;
+    color: black;
+
+    padding: 12px 25px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.lifestyle-content a:hover {
+    background-color: black;
+    color: white;
+}
+
