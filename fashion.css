@@ -1,60 +1,131 @@
 
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+    padding: 15px 30px;
+    gap: 20px;
+}
+
+/* Logo */
+.logo {
+    width: 180px;
+    height: auto;
+}
+
+/* Navigation Links */
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #454545;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Search and Login Container */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Search Button */
+.search-btn {
+    background-color: #FFFFFF;
+    color: #454545;
+    border: 1px solid #CCCCCC;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-size: 14px;
+    width: 80px;
+}
+
+/* Login Button */
+.login-btn {
+    background-color: #555555;
+    color: #FFFFFF;
+    border-radius: 25px;
+    padding: 10px 25px;
+    font-size: 14px;
+    text-decoration: none;
+    font-family: Arial;
+}
+
+.login-btn:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
 .fashion-banner {
     height: 450px;
     width: 100%;
-
     background-image: url("https://cdn.pixabay.com/photo/2015/12/06/09/15/maple-1079235_1280.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     display: flex;
     align-items: center;
-
     padding-left: 70px;
     box-sizing: border-box;
 }
-
 .banner-content {
     max-width: 500px;
     color: white;
 }
-
 .banner-content h1 {
     font-size: 45px;
     margin-bottom: 15px;
 }
-
 .banner-content p {
     font-size: 18px;
     margin-bottom: 25px;
 }
-
 .banner-content a {
     display: inline-block;
     background-color: white;
     color: black;
-
     padding: 12px 30px;
-
     text-decoration: none;
     font-weight: bold;
-
-    transition: 0.3s;
+    transition: 0.5s;
+    border-radius: 20px;
 }
-
 .banner-content a:hover {
     background-color: black;
     color: white;
 }
-
 .fashion-categories {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
     padding: 30px;
 }
-
 .category {
     flex: 1;
     height: 400px;
@@ -71,23 +142,18 @@
 .mens {
     background-image: url("https://play-lh.googleusercontent.com/bbI_Trh9v-VyDXY2iARJ4uFJ3i7uTBCzQEqGKSyShp_1CdLFdNG0p-7FFXdApB5MvIuJgtPG8Jjtuq0vAc1fh68");
 }
-
 .womens {
     background-image: url("https://cms.platform.next/cms2/content/v3/assets/blt4d9f8033b6239a77/blt6a67a9a3461f36d0/69db428b355068182bbdb88e/1467366.jpg");
 }
-
 .kids {
     background-image: url("https://m.media-amazon.com/images/I/612rupK8TQL._AC_UY1100_.jpg");
 }
-
 .category h2 {
     font-size: 30px;
 }
-
 .category p {
     font-size: 16px;
 }
-
 .category a {
     background-color: white;
     color: black;
@@ -95,14 +161,10 @@
     text-decoration: none;
     margin-bottom: 10px;
 }
-
 .category a:hover {
     background-color: black;
     color: white;
 }
-
-
-
 /* Men's Section */
 
 .mens-section {
@@ -110,22 +172,31 @@
     background-color: #f8f8f8;
 }
 
+/* Men's Card Hover Effect */
+
+.mens-card {
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.mens-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 15px;
+    transform: translateY(-5px);
+}
+
 .mens-heading {
     text-align: center;
     margin-bottom: 30px;
 }
-
 .mens-heading h2 {
     font-size: 32px;
     margin-bottom: 10px;
 }
-
 .mens-heading p {
     font-size: 16px;
 }
-
 /* Grid for Men's Cards */
-
 .mens-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -179,6 +250,19 @@
 .womens-section {
     padding: 40px;
     background-color: #fff8f8;
+}
+
+/* Women's Card Hover Effect */
+
+.womens-card {
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.womens-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 15px;
+    transform: translateY(-5px);
 }
 
 .womens-heading {
@@ -250,6 +334,19 @@
 .kids-section {
     padding: 40px;
     background-color: #f5f9ff;
+}
+
+/* Kids' Card Hover Effect */
+
+.kids-card {
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.kids-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 15px;
+    transform: translateY(-5px);
 }
 
 .kids-heading {
