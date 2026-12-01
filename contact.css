@@ -1,0 +1,19 @@
+.container
+{
+   padding-left: 100px;
+   padding-right: 100px;
+   background-color:#f8f5ee;
+   font-family:"Bree serif";
+}
+.h1
+{
+    font-size: 40px;
+}
+.h2
+{
+    font-size: 25px;
+}
+.p
+{
+    font-size: 15px;
+}
