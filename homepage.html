@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VELORA</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        playfair: ["Playfair Display", "serif"],
+                        poppins: ["Poppins", "sans-serif"],
+                        dancing: ["Dancing Script", "cursive"],
+                    },
+                },
+            },
+        }
+    </script>
+
+    <!-- Normal CSS -->
+    <link rel="stylesheet" href="homepage.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <img src="images/velora-logo.png" alt="Velora Logo" class="logo">
+
+        <nav>
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="Fashion.html">Fashion</a></li>
+                <li><a href="Lifestyle.html">Lifestyle</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-right">
+            <button class="search-btn">Search</button>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+
+    </header>
+
+    <section class="hero-section">
+
+    <div class="hero-content">
+        <h1>Step into Style</h1>
+        <p>Explore our latest collection</p>
+        <p class="hero-para"> • Fashion • Lifestyle</p>
+        <button>Explore Now</button>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/hero.png" alt="Fashion">
+    </div>
+
+</section>
+<section class="category-section">
+  <h2>--------Shop by Category--------</h2>
+  <div class="category-container">
+
+     <div class="category-card">
+            <div class="category-content">
+                <h3>Fashion</h3>
+                <p>Trendy Outfits for Every Mood</p>
+                <a href="Fashion.html">Shop Now →</a>
+            </div>
+            <img src="images/fashion.png" alt="Fashion">
+     </div>
+     <div class="category-card">
+            <div class="category-content">
+                <h3>Lifestyle</h3>
+                <p>Everyday Essentials for a Stylish Life</p>
+                <a href="Lifestyle.html">Shop Now →</a>
+            </div>
+            <img src="images/lifestyle.png" alt="Lifestyle">
+     </div>
+     <div class="category-card">
+            <div class="category-content">
+                <h3>Special</h3>
+                <p>Up to 50% off on Top Picks</p>
+                <a href="Fashion.html">Shop Now →</a>
+            </div>
+            <img src="images/offers.png" alt="Fashion">
+     </div>
+
+     
+
+  </div>
+</section>
+
+</body>
+</html>
