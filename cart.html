@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="cart.css">
+    
+</head>
+
+<body>
+    <div class="header">
+        <a href="index.html">Logo</a>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+    </div>
+    <div class="page-header">
+    <section>
+    <h1>Welcome to Our Shopping Cart</h1>
+    <p>Browse our products and add them to your cart!</p>
+    </section>
+    </div>
+    <div class="products">
+    <section>
+        <h2>Products</h2>
+        <div class="product1">
+            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12" alt="Product 1">
+            <h3>Product 1</h3>
+            <p>$10.00</p>
+            
+        </div>
+        <div class="product2">
+            <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990" alt="Product 2">
+            <h3>Product 2</h3>
+            <p>$15.00</p>
+        </div>
+    </section>
+    </div>
+        <section class="cart">
+        <table class="table">
+            <thead class="thead">
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody class="tbody">
+                <tr class="cart-item">
+                    <table>
+                        <tr>
+                            <td>Product 1</td>
+                            <td>$10.00</td>
+                            <td><input type="number" value="1" min="1"></td>
+                            <td>$10.00</td>
+                        </tr>
+                        <tr>
+                            <td>Product 2</td>
+                            <td>$15.00</td>
+                            <td><input type="number" value="1" min="1"></td>
+                            <td>$15.00</td>
+                        </tr>
+                </tr>
+                <!-- Product rows will be added dynamically -->
+            </tbody>
+        </table>
+        </section>
+        <div id="coupon">
+            <input type="text" placeholder="Enter coupon code">
+            <button>Apply Coupon</button>
+        </div>
+        <footer class="footer">
+            <h3>follow us</h3>
+            <div class="social-links">
+                <a href="https://facebook.com" target="_blank" class="social-link1">Facebook</a>
+                <a href="https://instagram.com" target="_blank" class="social-link">Instagram</a>
+                <a href="https://twitter.com" target="_blank" class="social-link3">Twitter</a>
+                <a href="https://whatsapp.com" target="_blank" class="social-link4">WhatsApp</a>
+            </div>
+            <p>&copy; 2026 Shopping Cart. All rights reserved.</p>
+        </footer>
+        <!-- Add more products as needed -->
+</body>
+
+</html>
