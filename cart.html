@@ -1,92 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <title>Shopping Cart</title>
+<html>
+  <head> 
+    <title class="title">Shopping Cart</title>
     <link rel="stylesheet" href="cart.css">
-    
-</head>
-
-<body>
-    <div class="header">
-        <a href="index.html">Logo</a>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="products.html">Products</a></li>
-                <li><a href="cart.html">Cart</a></li>
-            </ul>
-        </nav>
+    </head>
+  <body>
+    <header class="nav">
+        <div class="logo">
+            <nav>
+                <a href="">Home</a>
+                <a href="">Shop</a>
+                <a href="">About</a>
+                <a href="">Contact</a>
+                <a href="">Cart</a>
+            </nav>
     </header>
-    </div>
-    <div class="page-header">
-    <section>
-    <h1>Welcome to Our Shopping Cart</h1>
-    <p>Browse our products and add them to your cart!</p>
+    <section class="hero">
+        <h1>Shopping Cart</h1>
+        <p>Review your selected items and proceed to checkout.</p>
     </section>
-    </div>
-    <div class="products">
-    <section>
-        <h2>Products</h2>
-        <div class="product1">
-            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12" alt="Product 1">
-            <h3>Product 1</h3>
-            <p>$10.00</p>
-            
-        </div>
-        <div class="product2">
-            <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990" alt="Product 2">
-            <h3>Product 2</h3>
-            <p>$15.00</p>
-        </div>
-    </section>
-    </div>
-        <section class="cart">
-        <table class="table">
-            <thead class="thead">
+    <section class="cart-items"></section>
+        <table class="cart-table">
+            <thead>
                 <tr>
+                    <th>Image</th>
+                    <th>Remove</th>
                     <th>Product</th>
                     <th>Price</th>
                     <th>Quantity</th>
-                    <th>Total</th>
+                    <th>Subtotal</th>
                 </tr>
             </thead>
-            <tbody class="tbody">
-                <tr class="cart-item">
-                    <table>
-                        <tr>
-                            <td>Product 1</td>
-                            <td>$10.00</td>
-                            <td><input type="number" value="1" min="1"></td>
-                            <td>$10.00</td>
-                        </tr>
-                        <tr>
-                            <td>Product 2</td>
-                            <td>$15.00</td>
-                            <td><input type="number" value="1" min="1"></td>
-                            <td>$15.00</td>
-                        </tr>
+            <tbody class="cart1">
+                <tr>
+                    <td><button class="remove-btn">Remove</button></td>
+                    <td><img src="https://m.media-amazon.com/images/I/A16YlCTQRlL._CLa%7C2140%2C2000%7C91myLRXXpML.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SX569_.png" class="Shirt"></td>
+                    <td>Polar bear</td>
+                    <td>$29.99</td>
+                    <td>1</td>
+                    <td>$29.99</td>
                 </tr>
-                <!-- Product rows will be added dynamically -->
+                <tr>
+                    <td><button class="remove-btn">Remove</button></td>
+                    <td><img src="https://images.teepublic.com/derived/production/designs/19538998_0/1613694296/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_38_38_395x,s_630,q_90.jpg" class="Shirt"></td>
+                    <td>Arctic fox</td>
+                    <td>$39.99</td>
+                    <td>1</td>
+                    <td>$39.99</td>
+                </tr>
             </tbody>
         </table>
-        </section>
-        <div id="coupon">
-            <input type="text" placeholder="Enter coupon code">
-            <button>Apply Coupon</button>
-        </div>
-        <footer class="footer">
-            <h3>follow us</h3>
-            <div class="social-links">
-                <a href="https://facebook.com" target="_blank" class="social-link1">Facebook</a>
-                <a href="https://instagram.com" target="_blank" class="social-link">Instagram</a>
-                <a href="https://twitter.com" target="_blank" class="social-link3">Twitter</a>
-                <a href="https://whatsapp.com" target="_blank" class="social-link4">WhatsApp</a>
+        <section class="cart-bottom">
+            <div class="coupon">
+                <input type="text" placeholder="Coupon code">
+                <button class="apply-coupon">Apply Coupon</button>
+                <p class="coupon-message"></p>
             </div>
-            <p>&copy; 2026 Shopping Cart. All rights reserved.</p>
-        </footer>
-        <!-- Add more products as needed -->
-</body>
-
+            <div class="cart-total">
+                <h3>Cart Tools</h3>
+                <div class="total-row"> 
+                    <span>Total:</span>
+                    <span class="total-amount">$69.98</span>
+                </div>
+                <div class="total-row">
+                    <span>Shipping:</span>
+                    <span class="shipping-amount">$5.00</span>
+                </div>
+                <button class="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </section>
+        <footer class="footer">
+            <div class="footer-column">
+                <div class="footer-logo">Cart</div>
+            <h4>Contact Us</h4>
+            <p>&copy; 2024 Fashion Lifestyle. All rights reserved.</p>
+            <p>Have questions? Reach out to our support team!</p>
+            <h4>Follow Us</h4>
+            <p>Stay connected with us on social media and get the latest updates!</p>
+            </div>
+            <p>Facebook | Twitter | Instagram</p>
+        </div>
+  </body>
 </html>
