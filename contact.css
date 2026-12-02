@@ -34,16 +34,13 @@
 .div1
 {
     
-    
     flex:1;
     display:flex;
     justify-content: space-between;
     flex-direction:row;
     gap: 15px;
-    border: 10px solid white;
+    
     padding:20px;
-    
-    
 }
 .feature-card
 {
