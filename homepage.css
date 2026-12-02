@@ -18,6 +18,9 @@ body {
     background-color: #FFFFFF;
     padding: 15px 30px;
     gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 /* Logo */
@@ -85,6 +88,75 @@ nav ul li a:hover {
 .login-btn:hover {
     text-decoration: underline;
 }
+    
+/*tablet screen*/
+
+@media screen and (min-width:768px)and (max-width:1024px){
+    .header{
+        padding:10px 15px;
+        gap:10px;
+    }
+    .logo{
+        width:130px;
+    }
+    .nav ul{
+        gap:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .nav ul li a{
+        font-size:14px;
+    }
+    .nav-right{
+        gap:10px;
+    }
+    .search-btn{
+        padding:8px 15px;
+        font-size:12px;
+        width:70px;
+    }
+    .login-btn{
+        padding:8px 20px;
+        font-size:12px;
+    }
+}
+
+/* Mobile Screen */
+@media screen and (max-width:768px){
+    .header{
+        flex-direction:column;
+        padding:10px 15px;
+
+    }
+    .logo{
+        width:130px;
+    }
+    .nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:10px;
+    }
+    .nav ul li a{
+        font-size:14px;
+    }
+    .nav-right{
+        gap:10px;
+        justify-content:center;
+    }
+    .search-btn{
+        padding:8px 15px;
+        font-size:12px;
+        width:70px;
+    }
+    .login-btn{
+        padding:8px 20px;
+        font-size:12px;
+    }
+}
+
+
+
+
 
 /* Hero Section */
 
@@ -134,7 +206,7 @@ nav ul li a:hover {
 }
 
 .hero-image {
-    width: 50%;
+    width: 40%;
 }
 
 .hero-image img {
@@ -146,6 +218,51 @@ nav ul li a:hover {
     background-color: #454545;
     text-decoration: none;
 }
+
+@media screen and (min-width:768px) and (max-width:1024px){
+    .hero-section{
+        flex-direction:column;
+        height:auto;
+        padding:20px 0;
+    }
+    .hero-content{
+        width:100%;
+        text-align:center;
+    }
+    .hero-image{
+        width:100%;
+        margin-top:20px;
+    }
+    .hero-image img{
+        height:auto;
+    }
+}
+@media screen and (max-width:768px){
+    .hero-section{
+        flex-direction:column;
+        height:auto;
+        padding:20px 0;
+    }
+    .hero-content{
+        width:100%;
+        padding:0 10px;
+        text-align:center;
+    }
+    .hero-image{
+        width:100%;
+        margin-top:20px;
+    }
+    .hero-image img{
+        height:auto;
+    }
+    .hero-section h1{
+        font-size:28px;
+    }
+    .hero-section p{
+        font-size:18px;
+    }
+}
+
 
 /* Shop by Category */
 
@@ -228,6 +345,65 @@ nav ul li a:hover {
     text-decoration: none;
     color: #000000;
 }
+@media screen and (min-width:768px) and (max-width:1024px){
+    .category-container{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .category-card{
+        width:45%;
+        margin-bottom:15px;
+    }
+    .category-card img{
+        width:35%;
+    }
+    .category-card:hover{
+        transform:translateY(0);
+    }
+    .category-section h2{
+        font-size:24px;
+    }
+    .category-content h3{
+        font-size:18px;
+    }
+    .category-content p{
+        font-size:13px;
+    }
+    .category-content a{
+        font-size:12px;
+    }
+}
+@media (max-width:768px){
+    .category-container{
+        flex-direction:column;
+        align-items:center;
+    }
+    .category-card{
+        width:90%;
+        margin-bottom:15px;
+    }
+    .category-card img{
+        width:35%;
+    }
+    .category-card:hover{
+        transform:translateY(0);
+    }
+    .category-section h2{
+        font-size:24px;
+    }
+    .category-content h3{
+        font-size:18px;
+    }
+    .category-content p{
+        font-size:13px;
+    }
+    .category-content a{
+        font-size:12px;
+    }
+    .category-section{
+        padding:20px;
+    }
+}
 
 
 
@@ -252,6 +428,7 @@ nav ul li a:hover {
     font-size: 16px;
     color: #555555;
 }
+
 
 /* Trending Container */
 
@@ -309,41 +486,131 @@ nav ul li a:hover {
     transform: translateY(-5px);
     transition: all 0.3s ease;
 }
+
+@media screen and (min-width:768px) and (max-width:1024px){
+    .trending-container{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .trending-card{
+        width:45%;
+        margin-bottom:15px;
+        height: auto;
+    }
+    .trending-section h2{
+        font-size:24px;
+    }
+    .trending-section p{
+        font-size:14px;
+    }
+    .trending-card h3{
+        font-size:14px;
+    }
+    .trending-card p{
+        font-size:12px;
+    }
+}
+@media screen and (max-width:768px){
+    .trending-container{
+        flex-direction:column;
+        align-items:center;
+    }
+    .trending-card{
+        width:90%;
+        margin-bottom:15px;
+        height: auto;
+    }
+    .trending-section h2{
+        font-size:24px;
+    }
+    .trending-section p{
+        font-size:14px;
+    }
+    .trending-card h3{
+        font-size:14px;
+    }
+    .trending-card p{
+        font-size:12px;
+    }
+}
 /*seasonal sale section*/
-.season-sale{
-    background-color: #555555;
+.season-sale {
+    background-color: #F8F3F0;
     padding: 30px;
     text-align: center;
     border-radius: 10px;
     margin-right: 20px;
     margin-left: 20px;
 }
+
 .season-sale h2 {
     font-family: Georgia;
     font-size: 20px;
-    
-    color: #FFFFFF;
+    color: #A33D4A;
 }
+
 .season-sale h1 {
     font-family: Georgia;
     font-size: 36px;
     font-weight: bold;
-    color: #FFFFFF;
+    color: #454545;
 }
+
 .season-sale p {
     font-family: Arial;
     font-size: 16px;
-    color: #FFFFFF;
+    color: #555555;
 }
+
 .coupon-code {
-    border: 1px solid #FFFFFF;
+    background-color: #A33D4A;
+    border: 1px solid #A33D4A;
     color: #FFFFFF;
     width: 250px;
     padding: 10px;
     border-radius: 5px;
     font-size: 18px;
     font-weight: bold;
-    margin: 10px auto; ;
+    margin: 10px auto;
+}
+
+@media screen and (min-width:768px) and (max-width:1024px){
+    .season-sale{
+        padding:20px;
+        margin:10px;
+    }
+    .season-sale h2{
+        font-size:18px;
+    }
+    .season-sale h1{
+        font-size:28px;
+    }
+    .season-sale p{
+        font-size:14px;
+    }
+    .coupon-code{
+        width:200px;
+        font-size:16px;
+    }
+}
+@media screen and (max-width:768px){
+    .season-sale{
+        padding:20px;
+        margin:10px;
+    }
+    .season-sale h2{
+        font-size:18px;
+    }
+    .season-sale h1{
+        font-size:28px;
+    }
+    .season-sale p{
+        font-size:14px;
+    }
+    .coupon-code{
+        width:200px;
+        font-size:16px;
+    }
 }
 /*arrival section*/
 
@@ -415,60 +682,130 @@ nav ul li a:hover {
     background-color: #454545;
     text-decoration: none;
 }
+@media screen and (min-width:768px) and (max-width:1024px){
+    .arrivals-container{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .arrivals-card{
+        width:45%;
+        margin-bottom:15px;
+    }
+    .arrivals-section h2{
+        font-size:24px;
+    }
+    .arrivals-section p{
+        font-size:14px;
+    }
+    .arrivals-card h3{
+        font-size:20px;
+    }
+}
+@media screen and (max-width:768px){
+    .arrivals-container{
+        flex-direction:column;
+        align-items:center;
+    }
+    .arrivals-card{
+        width:90%;
+        margin-bottom:15px;
+    }
+    .arrivals-section h2{
+        font-size:24px;
+    }
+    .arrivals-section p{
+        font-size:14px;
+    }
+    .arrivals-card h3{
+        font-size:20px;
+    }
+}
 
-/* Know More Section */
-.know-more {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: #555555;
+/* Why shop card Section */
+/* Why Shop With VELORA */
+
+.why-shop {
+    background-color: #F8F3F0;
     padding: 30px;
-    margin: 20px;
+    margin: 30px 20px;
     border-radius: 10px;
+    text-align: center;
+}
+
+.why-shop h1 {
+    font-family: Georgia;
+    font-size: 30px;
+    font-weight: bold;
+    color: #454545;
+    margin-bottom: 30px;
+}
+
+.why-shop-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
     gap: 20px;
 }
 
-.know-heading {
-    width: 75%;
+.why-shop-card {
+    width: 25%;
+    text-align: center;
 }
 
-.know-heading h2 {
-    font-family: Georgia;
-    font-size: 28px;
+.why-shop-card img {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 15px;
+}
+
+.why-shop-card h2 {
+    font-size: 18px;
     font-weight: bold;
-    color: #FFFFFF;
-}
-
-.know-heading p {
-    font-family: Arial;
-    font-size: 16px;
-    color: #FFFFFF;
-    margin-top: 10px;
-}
-
-.know-heading  {
-    font-family: Arial;
-    font-size: 18px;
-    font-style: italic;
-}
-.know-tagline{
-    font-family: Arial;
-    font-size: 18px;
-    font-style: italic;
-}
-
-.about-btn {
-    
-    background-color: #FFFFFF;
     color: #454545;
-    padding: 10px 25px;
-    border-radius: 25px;
-    text-decoration: none;
-    font-size: 14px;
+    margin-bottom: 10px;
 }
-.about-btn:hover {
-    background-color: #F5F5F5;
-    text-decoration: none;
+
+.why-shop-card p {
+    font-size: 14px;
+    color: #555555;
+}
+@media screen and (min-width:768px) and (max-width:1024px){
+    .why-shop-container{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .why-shop-card{
+        width:45%;
+        margin-bottom:15px;
+    }
+    .why-shop h1{
+        font-size:24px;
+    }
+    .why-shop-card h2{
+        font-size:16px;
+    }
+    .why-shop-card p{
+        font-size:12px;
+    }
+}
+@media screen and (max-width:768px){
+    .why-shop-container{
+        flex-direction:column;
+        align-items:center;
+    }
+    .why-shop-card{
+        width:90%;
+        margin-bottom:15px;
+    }
+    .why-shop h1{
+        font-size:24px;
+    }
+    .why-shop-card h2{
+        font-size:16px;
+    }
+    .why-shop-card p{
+        font-size:12px;
+    }
 }
 
 /* Footer Section */
@@ -564,4 +901,51 @@ nav ul li a:hover {
     justify-content: space-between;
     align-items: center;
     font-size: 13px;
+}
+@media screen and (min-width:768px) and (max-width:1024px){
+    .footer-container{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .footer-brand{
+        width:45%;
+        margin-bottom:15px;
+    }
+    .footer h3{
+        font-size:16px;
+    }
+    .footer a{
+        font-size:12px;
+    }
+}
+@media screen and (max-width:768px){
+
+    .footer-container{
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+    }
+
+    .footer-brand{
+        width:90%;
+        margin-bottom:15px;
+    }
+
+    .footer h3{
+        font-size:16px;
+    }
+
+    .footer a{
+        font-size:12px;
+    }
+
+    .social-icons{
+        justify-content:center;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+        text-align:center;
+        gap:10px;
+    }
 }
