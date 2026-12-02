@@ -1,0 +1,120 @@
+.nav{
+    height: 100px;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#f8f8f8;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+    font-family:Roboto;
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url("https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1600")
+}
+h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+p{
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.cart-items{
+    padding: 20px;
+    overflow-y: auto;
+}
+.cart-table{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+.remove-btn{
+    padding: 5px 10px;
+    background-color: #ff0000;
+    color: #ffffff;
+    border: none;
+}
+.remove-btn:hover{
+    background-color: #cc0000;
+}
+th, td{
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+.cart-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.coupon{
+    width: 30%;
+}
+.apply-coupon{
+    padding: 10px 20px;
+    background-color: #00bcd4;
+    color: #ffffff;
+    border: none;
+}
+.cart-total{
+    width: 30%;
+    text-align: center;
+}
+.total-row{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 18px;
+}
+.total-amount{
+    font-weight: bold;
+}
+.total-row{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 18px;
+}
+.shipping-amount{
+    font-weight: bold;
+}
+.checkout-btn{
+    padding: 20px 30px;
+    background-color: #4caf50;
+    color: #ffffff;
+    border: none;
+}
+.footer{
+    padding: 20px;
+    text-align: center;
+}
+.footer-column{
+    margin-bottom: 20px;
+}
+.footer-logo{
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+    font-family:Roboto;
+}
