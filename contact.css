@@ -10,8 +10,6 @@
     align-items:center;
     justify-content:space-between;
     flex-direction:row;
-
-
 }
 .header a
 {
@@ -26,6 +24,7 @@
     height:500px;
     text-align:center;
     gap: 20px;
+    padding: 20px;
     
 }
 .div1
