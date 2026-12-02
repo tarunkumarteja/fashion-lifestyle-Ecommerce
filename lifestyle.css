@@ -1,0 +1,327 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Header */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+    padding: 15px 30px;
+    gap: 20px;
+}
+
+/* Logo */
+
+.logo {
+    width: 180px;
+    height: auto;
+}
+
+/* Navigation */
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #454545;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Search and Login */
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Search Button */
+
+.search-btn {
+    background-color: #FFFFFF;
+    color: #454545;
+    border: 1px solid #CCCCCC;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-size: 14px;
+    width: 80px;
+}
+
+/* Login Button */
+
+.login-btn {
+    background-color: #555555;
+    color: #FFFFFF;
+    border-radius: 25px;
+    padding: 10px 25px;
+    font-size: 14px;
+    text-decoration: none;
+    font-family: Arial;
+}
+
+.login-btn:hover {
+    text-decoration: underline;
+}
+
+
+/* Lifestyle Banner */
+
+.lifestyle-banner {
+    height: 450px;
+    width: 100%;
+    background-color: #EAE6E1;
+    background-image: url("images/lifestyle-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    padding-left: 70px;
+}
+
+.banner-content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 50%;
+}
+
+.banner-content h1 {
+    font-family: Georgia;
+    font-size: 40px;
+    color: #454545;
+}
+
+.banner-content p {
+    font-size: 18px;
+    color: #555555;
+}
+
+.banner-content a {
+    background-color: #555555;
+    color: #FFFFFF;
+    padding: 12px 25px;
+    text-decoration: none;
+    width: fit-content;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.banner-content a:hover {
+    background-color: #222222;
+}
+
+
+/* Shop by Category */
+
+.category-section {
+    padding: 35px 30px;
+    background-color: #FFFFFF;
+}
+
+.category-section h2 {
+    text-align: center;
+    font-family: Georgia;
+    font-size: 28px;
+    color: #454545;
+    margin-bottom: 25px;
+}
+
+
+/* Category Container */
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* Category Cards */
+
+.category-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: #F5F5F5;
+
+    padding: 15px;
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Category Images */
+
+.category-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+/* Category Text */
+
+.category-card h3 {
+    font-family: Georgia;
+    font-size: 20px;
+    color: #454545;
+    margin-top: 15px;
+}
+
+.category-card p {
+    font-size: 14px;
+    color: #555555;
+    margin: 10px 0;
+}
+
+.category-card a {
+    color: #454545;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+
+/* Category Hover Effect */
+
+.category-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 15px;
+    transform: translateY(-5px);
+}
+
+
+/* Product Section */
+
+.product-section {
+    padding: 35px 30px;
+    background-color: #F9F9F9;
+    margin-bottom: 15px;
+}
+
+.product-section h2 {
+    text-align: center;
+    font-family: Georgia;
+    font-size: 27px;
+    color: #454545;
+    margin-bottom: 25px;
+}
+
+
+/* Product Container */
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+/* Product Cards */
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: #FFFFFF;
+
+    padding: 15px;
+    border-radius: 10px;
+
+    text-align: center;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Product Images */
+
+.product-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+/* Product Text */
+
+.product-card h3 {
+    font-family: Georgia;
+    font-size: 18px;
+    color: #454545;
+    margin-top: 15px;
+}
+
+.product-card p {
+    font-size: 14px;
+    color: #777777;
+    margin: 10px 0;
+}
+
+.product-card a {
+    color: #454545;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+
+/* Product Hover Effect */
+
+.product-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 15px;
+    transform: translateY(-5px);
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #333333;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px;
+}
+
+.footer h2 {
+    font-family: Georgia;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin-top: 10px;
+}
