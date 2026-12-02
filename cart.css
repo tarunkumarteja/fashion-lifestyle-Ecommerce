@@ -1,18 +1,25 @@
-.nav{
+
+* {
+    font-family: Arial, Georgia, sans-serif;
+}
+
+.nav {
     height: 100px;
     padding: 0 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color:#f8f8f8;
+    background-color: #f8f8f8;
 }
-.logo{
+
+.logo {
     font-size: 24px;
     font-weight: bold;
     font-style: italic;
-    font-family:Arial,Georgia;
+
 }
-.hero{
+
+.hero {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -23,107 +30,209 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-image:url("https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1600")
+    background-image: url("images/shopping cart.jpeg");
 }
-h1{
+
+h1 {
     font-size: 48px;
     margin-bottom: 20px;
 }
-p{
+
+p {
     font-size: 24px;
     margin-bottom: 20px;
 }
-.cart-items{
+
+.cart-items {
     padding: 20px;
     overflow-y: auto;
 }
-.cart-table{
+
+.cart-table {
     width: 100%;
     border-collapse: collapse;
     text-align: center;
 }
-.remove-btn{
+
+.remove-btn {
     padding: 5px 10px;
     background-color: #ff0000;
     color: #ffffff;
     border: none;
-    order:1;
+    order: 1;
 }
-.remove-btn:hover{
+
+.remove-btn:hover {
     background-color: #cc0000;
 }
-th, td{
+
+th, td {
     padding: 10px;
     border: 1px solid #ddd;
 }
-img{
+
+img {
     width: 100px;
     height: 100px;
     object-fit: cover;
 }
-.cart-bottom{
+
+.cart-bottom {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px;
 }
-.coupon{
+
+.coupon {
     width: 30%;
     padding: 10px;
 }
-.coupon-input{
+
+.coupon-input {
     padding: 10px;
     margin-bottom: 10px;
+    margin-left: -28px;
+    margin-right: 3px;
+    justify-content: space-between;
 }
-.apply-coupon{
-    padding:12px;
+
+.apply-coupon {
+    padding: 12px;
     margin-top: 10px;
     background-color: #00bcd4;
     color: #ffffff;
     border: none;
 }
-.cart-total{
+
+.cart-total {
     width: 30%;
     text-align: center;
 }
-.total-row{
+
+.total-row {
     display: flex;
     justify-content: space-between;
     padding: 10px 0;
     border-bottom: 1px solid #ddd;
     font-size: 18px;
 }
-.total-amount{
+
+.total-amount {
     font-weight: bold;
 }
-.total-row{
-    display: flex;
-    justify-content: space-between;
-    padding: 10px 0;
-    border-bottom: 1px solid #ddd;
-    font-size: 18px;
-}
-.shipping-amount{
+
+.shipping-amount {
     font-weight: bold;
-   
 }
-.checkout-btn{
+
+.checkout-btn {
     padding: 10px;
     margin-top: 50px;
     background-color: #4caf50;
     color: #ffffff;
     border: none;
 }
-.footer{
+
+.footer {
     padding: 20px;
     text-align: center;
 }
-.footer-column{
+
+.footer-column {
     margin-bottom: 20px;
 }
-.footer-logo{
+
+.footer-logo {
     font-size: 24px;
     font-weight: bold;
     font-style: italic;
-    font-family:Arial,Georgia;
+}
+
+@media screen and (min-width: 769px) {
+
+    .cart-items {
+        height: 400px;
+    }
+
+    .cart-bottom {
+        flex-direction: row;
+    }
+
+    .coupon {
+        width: 30%;
+    }
+
+    .cart-total {
+        width: 30%;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .nav {
+        height: auto;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        height: 250px;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .cart-items {
+        height: 300px;
+        padding: 10px;
+        overflow-x: auto;
+    }
+
+    .cart-table {
+        min-width: 600px;
+    }
+
+    img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .cart-bottom {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .coupon {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .coupon-input {
+        margin-left: 0;
+        width: 90%;
+    }
+
+    .cart-total {
+        width: 100%;
+    }
+
+    .checkout-btn {
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    .footer {
+        padding: 15px;
+    }
+
 }
