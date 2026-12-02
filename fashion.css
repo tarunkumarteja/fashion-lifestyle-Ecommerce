@@ -1,13 +1,8 @@
 
 
-/* General Reset */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
 /* Header */
+
 .header {
     display: flex;
     justify-content: space-between;
@@ -15,15 +10,20 @@
     background-color: #FFFFFF;
     padding: 15px 30px;
     gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 /* Logo */
+
 .logo {
     width: 180px;
     height: auto;
 }
 
 /* Navigation Links */
+
 nav ul {
     display: flex;
     align-items: center;
@@ -41,7 +41,8 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
-/* Search and Login Container */
+/* Search and Login */
+
 .nav-right {
     display: flex;
     align-items: center;
@@ -49,6 +50,7 @@ nav ul li a:hover {
 }
 
 /* Search Button */
+
 .search-btn {
     background-color: #FFFFFF;
     color: #454545;
@@ -59,7 +61,13 @@ nav ul li a:hover {
     width: 80px;
 }
 
+.search-btn:hover {
+    background-color: #F5F5F5;
+    text-decoration: none;
+}
+
 /* Login Button */
+
 .login-btn {
     background-color: #555555;
     color: #FFFFFF;
@@ -74,6 +82,86 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
+/* Tablet Screen */
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+
+    .header {
+        padding: 10px 15px;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 130px;
+    }
+
+    .nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav ul li a {
+        font-size: 14px;
+    }
+
+    .nav-right {
+        gap: 10px;
+    }
+
+    .search-btn {
+        padding: 8px 15px;
+        font-size: 12px;
+        width: 70px;
+    }
+
+    .login-btn {
+        padding: 8px 20px;
+        font-size: 12px;
+    }
+}
+
+/* Mobile Screen */
+
+@media screen and (max-width:768px) {
+
+    .header {
+        flex-direction: column;
+        padding: 10px 15px;
+    }
+
+    .logo {
+        width: 130px;
+    }
+
+    .nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav ul li a {
+        font-size: 14px;
+    }
+
+    .nav-right {
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .search-btn {
+        padding: 8px 15px;
+        font-size: 12px;
+        width: 70px;
+    }
+
+    .login-btn {
+        padding: 8px 20px;
+        font-size: 12px;
+    }
+}
+
+
 
 
 
@@ -83,20 +171,20 @@ nav ul li a:hover {
 
 
 .fashion-banner {
-    height: 450px;
+    height: 650px;
     width: 100%;
-    background-image: url("https://cdn.pixabay.com/photo/2015/12/06/09/15/maple-1079235_1280.jpg");
+    background-image: url("images/fashion\ banner1.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     display: flex;
     align-items: center;
-    padding-left: 70px;
+    padding-left: 230px;
     box-sizing: border-box;
 }
 .banner-content {
     max-width: 500px;
-    color: white;
+    color: #222438  ;
 }
 .banner-content h1 {
     font-size: 45px;
@@ -137,29 +225,31 @@ nav ul li a:hover {
     align-items: center;
     padding: 20px;
     box-sizing: border-box;
-    color: white;
+    color: #222438;
 }
 .mens {
-    background-image: url("https://play-lh.googleusercontent.com/bbI_Trh9v-VyDXY2iARJ4uFJ3i7uTBCzQEqGKSyShp_1CdLFdNG0p-7FFXdApB5MvIuJgtPG8Jjtuq0vAc1fh68");
+    background-image: url("images/mens\ banner.jpeg");
 }
 .womens {
-    background-image: url("https://cms.platform.next/cms2/content/v3/assets/blt4d9f8033b6239a77/blt6a67a9a3461f36d0/69db428b355068182bbdb88e/1467366.jpg");
+    background-image: url("images/womens\ banner.jpeg");
 }
 .kids {
-    background-image: url("https://m.media-amazon.com/images/I/612rupK8TQL._AC_UY1100_.jpg");
+    background-image: url("images/kids\ banner.jpeg");
 }
 .category h2 {
     font-size: 30px;
+    padding: 20px;
 }
 .category p {
     font-size: 16px;
 }
 .category a {
-    background-color: white;
+    background-color: beige;
     color: black;
     padding: 12px 25px;
     text-decoration: none;
     margin-bottom: 10px;
+    border-radius: 10px;
 }
 .category a:hover {
     background-color: black;
@@ -419,7 +509,7 @@ nav ul li a:hover {
     height: 300px;
     width: 100%;
 
-    background-image: url("https://www.shutterstock.com/image-vector/fashion-accessories-word-concepts-banner-260nw-1215662854.jpg");
+    background-image: url("images/fa-banner.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -467,3 +557,166 @@ nav ul li a:hover {
     color: white;
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+/* Footer Section */
+
+.footer {
+    background-color: #454545;
+    color: #FFFFFF;
+    padding: 30px;
+    margin-top: 30px;
+    font-family: Arial;
+    height: 100%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+/* Footer Brand */
+
+.footer-brand h2 {
+    font-family: Georgia;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.footer-brand p {
+    font-family: Georgia;
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 8px;
+}
+
+/* Footer Headings */
+
+.footer h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Footer Links */
+
+.footer ul {
+    list-style-type: none;
+}
+
+.footer li {
+    margin-bottom: 8px;
+}
+
+.footer a {
+    color: #FFFFFF;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Social Media Icons */
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+}
+
+.footer-social p {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+/* Horizontal Line */
+
+.footer hr {
+    border: 1px solid #999999;
+    margin: 25px 0;
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+/* Tablet Screen */
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+
+    .footer-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .footer-brand {
+        width: 45%;
+        margin-bottom: 15px;
+    }
+
+    .footer h3 {
+        font-size: 16px;
+    }
+
+    .footer a {
+        font-size: 12px;
+    }
+}
+
+/* Mobile Screen */
+
+@media screen and (max-width:768px) {
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-brand {
+        width: 90%;
+        margin-bottom: 15px;
+    }
+
+    .footer h3 {
+        font-size: 16px;
+    }
+
+    .footer a {
+        font-size: 12px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}

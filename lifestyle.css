@@ -90,10 +90,10 @@ nav ul li a:hover {
 /* Lifestyle Banner */
 
 .lifestyle-banner {
-    height: 450px;
+    height: 600px;
     width: 100%;
     background-color: #EAE6E1;
-    background-image: url("images/lifestyle-banner.jpg");
+    background-image: url("images/lifestyle\ main\ banner.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
