@@ -85,7 +85,7 @@ nav ul li a:hover {
 .fashion-banner {
     height: 450px;
     width: 100%;
-    background-image: url("https://cdn.pixabay.com/photo/2015/12/06/09/15/maple-1079235_1280.jpg");
+    background-image: url("images/fashion\ banner1.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -140,13 +140,13 @@ nav ul li a:hover {
     color: white;
 }
 .mens {
-    background-image: url("https://play-lh.googleusercontent.com/bbI_Trh9v-VyDXY2iARJ4uFJ3i7uTBCzQEqGKSyShp_1CdLFdNG0p-7FFXdApB5MvIuJgtPG8Jjtuq0vAc1fh68");
+    background-image: url("images/mens\ banner.jpeg");
 }
 .womens {
-    background-image: url("https://cms.platform.next/cms2/content/v3/assets/blt4d9f8033b6239a77/blt6a67a9a3461f36d0/69db428b355068182bbdb88e/1467366.jpg");
+    background-image: url("images/womens\ banner.jpeg");
 }
 .kids {
-    background-image: url("https://m.media-amazon.com/images/I/612rupK8TQL._AC_UY1100_.jpg");
+    background-image: url("images/kids\ banner.jpeg");
 }
 .category h2 {
     font-size: 30px;
@@ -419,7 +419,7 @@ nav ul li a:hover {
     height: 300px;
     width: 100%;
 
-    background-image: url("https://www.shutterstock.com/image-vector/fashion-accessories-word-concepts-banner-260nw-1215662854.jpg");
+    background-image: url("images/lifestyle\ footer.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
