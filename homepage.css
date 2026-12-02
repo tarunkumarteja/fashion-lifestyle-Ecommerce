@@ -91,7 +91,7 @@ nav ul li a:hover {
     
 /*tablet screen*/
 
-@media screen and (max-width:768px)and (max-width:1024px){
+@media screen and (min-width:768px)and (max-width:1024px){
     .header{
         padding:10px 15px;
         gap:10px;
@@ -219,7 +219,7 @@ nav ul li a:hover {
     text-decoration: none;
 }
 
-@media screen and (max-width:768px) and (max-width:1024px){
+@media screen and (min-width:768px) and (max-width:1024px){
     .hero-section{
         flex-direction:column;
         height:auto;
@@ -345,6 +345,65 @@ nav ul li a:hover {
     text-decoration: none;
     color: #000000;
 }
+@media screen and (min-width:768px) and (max-width:1024px){
+    .category-container{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .category-card{
+        width:45%;
+        margin-bottom:15px;
+    }
+    .category-card img{
+        width:35%;
+    }
+    .category-card:hover{
+        transform:translateY(0);
+    }
+    .category-section h2{
+        font-size:24px;
+    }
+    .category-content h3{
+        font-size:18px;
+    }
+    .category-content p{
+        font-size:13px;
+    }
+    .category-content a{
+        font-size:12px;
+    }
+}
+@media (max-width:768px){
+    .category-container{
+        flex-direction:column;
+        align-items:center;
+    }
+    .category-card{
+        width:90%;
+        margin-bottom:15px;
+    }
+    .category-card img{
+        width:35%;
+    }
+    .category-card:hover{
+        transform:translateY(0);
+    }
+    .category-section h2{
+        font-size:24px;
+    }
+    .category-content h3{
+        font-size:18px;
+    }
+    .category-content p{
+        font-size:13px;
+    }
+    .category-content a{
+        font-size:12px;
+    }
+    .category-section{
+        padding:20px;
+    }
+}
 
 
 
@@ -369,6 +428,7 @@ nav ul li a:hover {
     font-size: 16px;
     color: #555555;
 }
+
 
 /* Trending Container */
 
@@ -426,6 +486,53 @@ nav ul li a:hover {
     transform: translateY(-5px);
     transition: all 0.3s ease;
 }
+
+@media screen and (min-width:768px) and (max-width:1024px){
+    .trending-container{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .trending-card{
+        width:45%;
+        margin-bottom:15px;
+        height: auto;
+    }
+    .trending-section h2{
+        font-size:24px;
+    }
+    .trending-section p{
+        font-size:14px;
+    }
+    .trending-card h3{
+        font-size:14px;
+    }
+    .trending-card p{
+        font-size:12px;
+    }
+}
+@media screen and (max-width:768px){
+    .trending-container{
+        flex-direction:column;
+        align-items:center;
+    }
+    .trending-card{
+        width:90%;
+        margin-bottom:15px;
+        height: auto;
+    }
+    .trending-section h2{
+        font-size:24px;
+    }
+    .trending-section p{
+        font-size:14px;
+    }
+    .trending-card h3{
+        font-size:14px;
+    }
+    .trending-card p{
+        font-size:12px;
+    }
+}
 /*seasonal sale section*/
 .season-sale {
     background-color: #F8F3F0;
@@ -465,6 +572,45 @@ nav ul li a:hover {
     font-size: 18px;
     font-weight: bold;
     margin: 10px auto;
+}
+
+@media screen and (min-width:768px) and (max-width:1024px){
+    .season-sale{
+        padding:20px;
+        margin:10px;
+    }
+    .season-sale h2{
+        font-size:18px;
+    }
+    .season-sale h1{
+        font-size:28px;
+    }
+    .season-sale p{
+        font-size:14px;
+    }
+    .coupon-code{
+        width:200px;
+        font-size:16px;
+    }
+}
+@media screen and (max-width:768px){
+    .season-sale{
+        padding:20px;
+        margin:10px;
+    }
+    .season-sale h2{
+        font-size:18px;
+    }
+    .season-sale h1{
+        font-size:28px;
+    }
+    .season-sale p{
+        font-size:14px;
+    }
+    .coupon-code{
+        width:200px;
+        font-size:16px;
+    }
 }
 /*arrival section*/
 
@@ -536,6 +682,44 @@ nav ul li a:hover {
     background-color: #454545;
     text-decoration: none;
 }
+@media screen and (min-width:768px) and (max-width:1024px){
+    .arrivals-container{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .arrivals-card{
+        width:45%;
+        margin-bottom:15px;
+    }
+    .arrivals-section h2{
+        font-size:24px;
+    }
+    .arrivals-section p{
+        font-size:14px;
+    }
+    .arrivals-card h3{
+        font-size:20px;
+    }
+}
+@media screen and (max-width:768px){
+    .arrivals-container{
+        flex-direction:column;
+        align-items:center;
+    }
+    .arrivals-card{
+        width:90%;
+        margin-bottom:15px;
+    }
+    .arrivals-section h2{
+        font-size:24px;
+    }
+    .arrivals-section p{
+        font-size:14px;
+    }
+    .arrivals-card h3{
+        font-size:20px;
+    }
+}
 
 /* Why shop card Section */
 /* Why Shop With VELORA */
@@ -584,6 +768,44 @@ nav ul li a:hover {
 .why-shop-card p {
     font-size: 14px;
     color: #555555;
+}
+@media screen and (min-width:768px) and (max-width:1024px){
+    .why-shop-container{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .why-shop-card{
+        width:45%;
+        margin-bottom:15px;
+    }
+    .why-shop h1{
+        font-size:24px;
+    }
+    .why-shop-card h2{
+        font-size:16px;
+    }
+    .why-shop-card p{
+        font-size:12px;
+    }
+}
+@media screen and (max-width:768px){
+    .why-shop-container{
+        flex-direction:column;
+        align-items:center;
+    }
+    .why-shop-card{
+        width:90%;
+        margin-bottom:15px;
+    }
+    .why-shop h1{
+        font-size:24px;
+    }
+    .why-shop-card h2{
+        font-size:16px;
+    }
+    .why-shop-card p{
+        font-size:12px;
+    }
 }
 
 /* Footer Section */
@@ -679,4 +901,51 @@ nav ul li a:hover {
     justify-content: space-between;
     align-items: center;
     font-size: 13px;
+}
+@media screen and (min-width:768px) and (max-width:1024px){
+    .footer-container{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .footer-brand{
+        width:45%;
+        margin-bottom:15px;
+    }
+    .footer h3{
+        font-size:16px;
+    }
+    .footer a{
+        font-size:12px;
+    }
+}
+@media screen and (max-width:768px){
+
+    .footer-container{
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+    }
+
+    .footer-brand{
+        width:90%;
+        margin-bottom:15px;
+    }
+
+    .footer h3{
+        font-size:16px;
+    }
+
+    .footer a{
+        font-size:12px;
+    }
+
+    .social-icons{
+        justify-content:center;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+        text-align:center;
+        gap:10px;
+    }
 }
