@@ -10,7 +10,7 @@
     font-size: 24px;
     font-weight: bold;
     font-style: italic;
-    font-family:Roboto;
+    font-family:Arial,Georgia;
 }
 .hero{
     display: flex;
@@ -47,6 +47,7 @@ p{
     background-color: #ff0000;
     color: #ffffff;
     border: none;
+    order:1;
 }
 .remove-btn:hover{
     background-color: #cc0000;
@@ -68,9 +69,15 @@ img{
 }
 .coupon{
     width: 30%;
+    padding: 10px;
+}
+.coupon-input{
+    padding: 10px;
+    margin-bottom: 10px;
 }
 .apply-coupon{
-    padding: 10px 20px;
+    padding:12px;
+    margin-top: 10px;
     background-color: #00bcd4;
     color: #ffffff;
     border: none;
@@ -98,9 +105,11 @@ img{
 }
 .shipping-amount{
     font-weight: bold;
+   
 }
 .checkout-btn{
-    padding: 20px 30px;
+    padding: 10px;
+    margin-top: 50px;
     background-color: #4caf50;
     color: #ffffff;
     border: none;
@@ -116,5 +125,5 @@ img{
     font-size: 24px;
     font-weight: bold;
     font-style: italic;
-    font-family:Roboto;
+    font-family:Arial,Georgia;
 }
