@@ -18,6 +18,9 @@ body {
     background-color: #FFFFFF;
     padding: 15px 30px;
     gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 /* Logo */
