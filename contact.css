@@ -1,7 +1,8 @@
 .container
 {
    background-color:#f8f5ee;
-   font-family:"Bree serif";
+   font-family:"Arial", "Georgia";
+
 
 }
 .header 
@@ -28,8 +29,6 @@
     gap: 20px;
     padding: 20px;
     
-
-    
 }
 .div1
 {
@@ -39,8 +38,8 @@
     justify-content: space-between;
     flex-direction:row;
     gap: 15px;
-    
     padding:20px;
+
 }
 .feature-card
 {
@@ -105,3 +104,19 @@
 {
     padding-left:20px;
 }
+.story
+{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.left
+{
+    order:2;
+}
+.right
+{
+    order:1;
+    padding-left: 20px;
+}
+   
