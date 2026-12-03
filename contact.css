@@ -165,7 +165,7 @@ nav ul li a:hover {
 .container
 {
    background-color:#f8f5ee;
-   font-family:"Arial", "Georgia";
+   
 
 }
 .about-hero
@@ -176,7 +176,10 @@ nav ul li a:hover {
     text-align:center;
     gap: 20px;
     padding: 20px;
-    font-size: 13px;
+    font-size: 18px;
+}
+.p{
+   font-size:14px;
 }
 .values-grid
 {
