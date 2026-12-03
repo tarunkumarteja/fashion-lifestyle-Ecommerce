@@ -4,6 +4,7 @@
 <head>
     <title class="title">Shopping Cart</title>
     <link rel="stylesheet" href="cart.css">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
 </head>
 <body>
     
@@ -36,40 +37,49 @@
         <!-- <p>Review your selected items and proceed to checkout.</p> -->
     </section>
 
-    <section class="cart-items"></section>
+    <section class="cart-items">
 
-    <table class="cart-table">
-        <thead>
-            <tr>
-                <th>Remove</th>
-                <th>Image</th>
-                <th>Product</th>
-                <th>Price</th>
-                <th>Quantity</th>
-                <th>Subtotal</th>
-            </tr>
-        </thead>
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>Remove</th>
+                    <th>Image</th>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
 
-        <tbody class="cart1">
-            <tr>
-                <td><button class="remove-btn">Remove</button></td>
-                <td><img src="images/trending5.png" class="Shirt"></td>
-                <td>Shoes</td>
-                <td>$29.99</td>
-                <td>1</td>
-                <td>$29.99</td>
-            </tr>
+            <tbody class="cart1">
+                <tr>
+                    <td><button class="remove-btn">Remove</button></td>
+                    <td><img src="images/trending5.png" class="Shoes"></td>
+                    <td>Shoes</td>
+                    <td>&#8377;29.99</td>
+                    <td>1</td>
+                    <td>&#8377;29.99</td>
+                </tr>
 
-            <tr>
-                <td><button class="remove-btn">Remove</button></td>
-                <td><img src="images/trending1.png" class="Shirt"></td>
-                <td>Shirt</td>
-                <td>$39.99</td>
-                <td>1</td>
-                <td>$39.99</td>
-            </tr>
-        </tbody>
-    </table>
+                <tr>
+                    <td><button class="remove-btn">Remove</button></td>
+                    <td><img src="images/trending1.png" class="Shirt"></td>
+                    <td>Men Shirt</td>
+                    <td>&#8377;39.99</td>
+                    <td>1</td>
+                    <td>&#8377;39.99</td>
+                </tr>
+                <tr>
+                    <td><button class="remove-btn">Remove</button></td>
+                    <td><img src="images/trending3.png" class="Watch"></td>
+                    <td>Watch</td>
+                    <td>&#8377;49.99</td>
+                    <td>1</td>
+                    <td>&#8377;49.99</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
 
     <section class="cart-bottom">
         <div class="coupon">
@@ -83,12 +93,12 @@
 
             <div class="total-row">
                 <span>Total:</span>
-                <span class="total-amount">$69.98</span>
+                <span class="total-amount">&#8377;119.97</span>
             </div>
 
             <div class="total-row">
                 <span>Shipping:</span>
-                <span class="shipping-amount">$5.00</span>
+                <span class="shipping-amount">&#8377;5.00</span>
             </div>
 
             <button class="checkout-btn">Proceed to Checkout</button>
