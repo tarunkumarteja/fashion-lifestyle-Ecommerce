@@ -4,59 +4,82 @@
 <head>
     <title class="title">Shopping Cart</title>
     <link rel="stylesheet" href="cart.css">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
 </head>
 <body>
-    <header class="nav">
-        <div class="logo">
-            <nav>
-                <a href="">Home</a>
-                <a href="">Shop</a>
-                <a href="">About</a>
-                <a href="">Contact</a>
-                <a href="">Cart</a>
-            </nav>
-        </div>
-    </header>
+    
+<header class="header">
+
+    <a href="index.html">
+        <img src="images/velora-logo.png" alt="Velora Logo" class="logo">
+    </a>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Fashion.html">Fashion</a></li>
+            <li><a href="Lifestyle.html">Lifestyle</a></li>
+            <li><a href="contact.html">About Us</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+    </nav>
+
+    <div class="nav-right">
+        <button class="search-btn">Search</button>
+        <a href="login.html" class="login-btn">Login</a>
+    </div>
+
+</header>
+
 
     <section class="hero">
-        <h1>Shopping Cart</h1>
-        <p>Review your selected items and proceed to checkout.</p>
+        <!-- <h1>Shopping Cart</h1> -->
+        <!-- <p>Review your selected items and proceed to checkout.</p> -->
     </section>
 
-    <section class="cart-items"></section>
+    <section class="cart-items">
 
-    <table class="cart-table">
-        <thead>
-            <tr>
-                <th>Remove</th>
-                <th>Image</th>
-                <th>Product</th>
-                <th>Price</th>
-                <th>Quantity</th>
-                <th>Subtotal</th>
-            </tr>
-        </thead>
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>Remove</th>
+                    <th>Image</th>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
 
-        <tbody class="cart1">
-            <tr>
-                <td><button class="remove-btn">Remove</button></td>
-                <td><img src="images/trending5.png" class="Shirt"></td>
-                <td>Shoes</td>
-                <td>$29.99</td>
-                <td>1</td>
-                <td>$29.99</td>
-            </tr>
+            <tbody class="cart1">
+                <tr>
+                    <td><button class="remove-btn">Remove</button></td>
+                    <td><img src="images/trending5.png" class="Shoes"></td>
+                    <td>Shoes</td>
+                    <td>&#8377;29.99</td>
+                    <td>1</td>
+                    <td>&#8377;29.99</td>
+                </tr>
 
-            <tr>
-                <td><button class="remove-btn">Remove</button></td>
-                <td><img src="images/trending1.png" class="Shirt"></td>
-                <td>Shirt</td>
-                <td>$39.99</td>
-                <td>1</td>
-                <td>$39.99</td>
-            </tr>
-        </tbody>
-    </table>
+                <tr>
+                    <td><button class="remove-btn">Remove</button></td>
+                    <td><img src="images/trending1.png" class="Shirt"></td>
+                    <td>Men Shirt</td>
+                    <td>&#8377;39.99</td>
+                    <td>1</td>
+                    <td>&#8377;39.99</td>
+                </tr>
+                <tr>
+                    <td><button class="remove-btn">Remove</button></td>
+                    <td><img src="images/trending3.png" class="Watch"></td>
+                    <td>Watch</td>
+                    <td>&#8377;49.99</td>
+                    <td>1</td>
+                    <td>&#8377;49.99</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
 
     <section class="cart-bottom">
         <div class="coupon">
@@ -70,29 +93,80 @@
 
             <div class="total-row">
                 <span>Total:</span>
-                <span class="total-amount">$69.98</span>
+                <span class="total-amount">&#8377;119.97</span>
             </div>
 
             <div class="total-row">
                 <span>Shipping:</span>
-                <span class="shipping-amount">$5.00</span>
+                <span class="shipping-amount">&#8377;5.00</span>
             </div>
 
             <button class="checkout-btn">Proceed to Checkout</button>
         </div>
     </section>
 
-    <footer class="footer">
-        <div class="footer-column">
-            <div class="footer-logo">Cart</div>
-            <h4>Contact Us</h4>
-            <p>&copy; 2024 Fashion Lifestyle. All rights reserved.</p>
-            <p>Have questions? Reach out to our support team!</p>
-            <h4>Follow Us</h4>
-            <p>Stay connected with us on social media and get the latest updates!</p>
+    
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>VELORA</h2>
+            <p>Elegance in Every Detail</p>
+            <p>Fashion & Lifestyle</p>
         </div>
 
-        <p>Facebook | Twitter | Instagram</p>
-    </footer>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Fashion.html">Fashion</a></li>
+                <li><a href="Lifestyle.html">Lifestyle</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-support">
+            <h3>Customer Support</h3>
+            <ul>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Shipping Info</a></li>
+                <li><a href="#">Return Policy</a></li>
+                <li><a href="about.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+                <a href="#">
+                    <img src="images/instagram.png" alt="Instagram">
+                </a>
+
+                <a href="#">
+                    <img src="images/facebook.png" alt="Facebook">
+                </a>
+
+                <a href="#">
+                    <img src="images/youtube.png" alt="YouTube">
+                </a>
+            </div>
+
+            <p>Stay connected with VELORA</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+        <p>@ 2026 VELORA. All rights reserved.</p>
+        <p>Dress Better. Live Better.</p>
+    </div>
+
+</footer>
+
 </body>
 </html>
