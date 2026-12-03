@@ -161,14 +161,9 @@ nav ul li a:hover {
     }
 }
 
-
-
-
-
-
-
-
-
+* {
+    font-family: Arial, Georgia, sans-serif;
+}
 
 .fashion-banner {
     height: 650px;
@@ -555,5 +550,315 @@ nav ul li a:hover {
 .lifestyle-content a:hover {
     background-color: black;
     color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Footer Section */
+
+.footer {
+    background-color: #454545;
+    color: #FFFFFF;
+    padding: 30px;
+    margin-top: 30px;
+    font-family: Arial;
+    height: 100%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+/* Footer Brand */
+
+.footer-brand h2 {
+    font-family: Georgia;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.footer-brand p {
+    font-family: Georgia;
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 8px;
+}
+
+/* Footer Headings */
+
+.footer h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Footer Links */
+
+.footer ul {
+    list-style-type: none;
+}
+
+.footer li {
+    margin-bottom: 8px;
+}
+
+.footer a {
+    color: #FFFFFF;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Social Media Icons */
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+}
+
+.footer-social p {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+/* Horizontal Line */
+
+.footer hr {
+    border: 1px solid #999999;
+    margin: 25px 0;
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+/* Tablet Screen */
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+
+    .footer-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .footer-brand {
+        width: 45%;
+        margin-bottom: 15px;
+    }
+
+    .footer h3 {
+        font-size: 16px;
+    }
+
+    .footer a {
+        font-size: 12px;
+    }
+}
+
+
+
+/* Tablet View */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    @media (min-width: 769px) and (max-width: 1024px) {
+
+    .fashion-banner {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        text-align: left;
+        padding: 30px;
+        box-sizing: border-box;
+    }
+
+    .fashion-banner h1,
+    .fashion-banner h2,
+    .fashion-banner p,
+    .fashion-banner button {
+        text-align: left;
+        margin-left: 0;
+        transform: none;
+    }
+}
+}
+
+
+/* @media (max-width: 1024px) {
+    * {
+        outline: 1px solid red;
+    }
+} */
+
+/* Tablet and Mobile Width Fix */
+@media (max-width: 1024px) {
+
+    .fashion-banner,
+    .lifestyle-banner,
+    .footer-banner {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    img {
+        max-width: 100%;
+    }
+}
+
+
+/* Mobile Screen */
+
+@media screen and (max-width:768px) {
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-brand {
+        width: 90%;
+        margin-bottom: 15px;
+    }
+
+    .footer h3 {
+        font-size: 16px;
+    }
+
+    .footer a {
+        font-size: 12px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
+
+
+
+/* @media (max-width: 768px) {
+    * {
+        outline: 1px solid red;
+    }
+} */
+
+
+
+
+
+
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .mens-container,
+    .womens-container,
+    .kids-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .mens-section,
+    .womens-section,
+    .kids-section {
+        padding: 20px 15px;
+    }
+
+    .fashion-categories {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .fashion-banner {
+    width: 100%;
+    height: 400px;
+    padding: 40px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    text-align: left;
+}
+
+.fashion-banner h1 {
+    font-size: 24px;
+    line-height: 1.2;
+    margin: 0 0 10px 0;
+}
+
+.fashion-banner h2 {
+    font-size: 20px;
+}
+
+.fashion-banner p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.fashion-banner button {
+    font-size: 12px;
+    padding: 8px 16px;
+}
+
+    .lifestyle-banner {
+        padding: 20px;
+    }
+
+    .mens-card img,
+    .womens-card img,
+    .kids-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
 }
 

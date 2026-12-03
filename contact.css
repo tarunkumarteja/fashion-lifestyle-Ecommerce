@@ -1,26 +1,174 @@
+
+/* Header */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+    padding: 15px 30px;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+
+.logo {
+    width: 180px;
+    height: auto;
+}
+
+/* Navigation Links */
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #454545;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Search and Login */
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Search Button */
+
+.search-btn {
+    background-color: #FFFFFF;
+    color: #454545;
+    border: 1px solid #CCCCCC;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-size: 14px;
+    width: 80px;
+}
+
+.search-btn:hover {
+    background-color: #F5F5F5;
+    text-decoration: none;
+}
+
+/* Login Button */
+
+.login-btn {
+    background-color: #555555;
+    color: #FFFFFF;
+    border-radius: 25px;
+    padding: 10px 25px;
+    font-size: 14px;
+    text-decoration: none;
+    font-family: Arial;
+}
+
+.login-btn:hover {
+    text-decoration: underline;
+}
+
+/* Tablet Screen */
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+
+    .header {
+        padding: 10px 15px;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 130px;
+    }
+
+    .nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav ul li a {
+        font-size: 14px;
+    }
+
+    .nav-right {
+        gap: 10px;
+    }
+
+    .search-btn {
+        padding: 8px 15px;
+        font-size: 12px;
+        width: 70px;
+    }
+
+    .login-btn {
+        padding: 8px 20px;
+        font-size: 12px;
+    }
+}
+
+/* Mobile Screen */
+
+@media screen and (max-width:768px) {
+
+    .header {
+        flex-direction: column;
+        padding: 10px 15px;
+    }
+
+    .logo {
+        width: 130px;
+    }
+
+    .nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav ul li a {
+        font-size: 14px;
+    }
+
+    .nav-right {
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .search-btn {
+        padding: 8px 15px;
+        font-size: 12px;
+        width: 70px;
+    }
+
+    .login-btn {
+        padding: 8px 20px;
+        font-size: 12px;
+    }
+}
+
+
+
+
 .container
 {
    background-color:#f8f5ee;
-   font-family:"Arial", "Georgia";
-
-
-}
-.header 
-{
-
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    flex-direction:row;
-}
-.header a
-{
-
-    text-decoration:none;
-    color:black;
+   
 
 }
-.div
+.about-hero
 {
     background-image:url("./image.jpeg");
     background-size:cover;
@@ -28,9 +176,12 @@
     text-align:center;
     gap: 20px;
     padding: 20px;
-    
+    font-size: 18px;
 }
-.div1
+.p{
+   font-size:14px;
+}
+.values-grid
 {
     
     flex:1;
@@ -39,6 +190,7 @@
     flex-direction:row;
     gap: 15px;
     padding:20px;
+    font-size: 13px;
 
 }
 .feature-card
@@ -49,36 +201,21 @@
     border: 5px solid white;
     text-align:center;
     background-color:#ffffff;
+    font-size: 13px;
 }
-.img1
-{
-    height:70px;
-    width:70px;
-    text-align:center;
-    justify-content:center;
-    
-}
-.img2
+.value-icon
 {
     height:70px;
     width:70px;
     text-align:center;
     justify-content:center;
 }
-.img3
-{
-    
-    height:70px;
-    width:70px;
-    text-align:center;
-    justify-content:center;
-}
-.card
+.contact-wrapper
 {
     display:flex;
     gap:30px;
 }
-.left-side
+.contact-form-box
 {
     flex:1;
     order:1;
@@ -86,21 +223,24 @@
     background-color:#ffffff;
     border-radius: 20px;
     padding: 20px;
-    margin:30px;
+    margin:20px;
     margin-bottom:20px;
+    font-size: 13px;
 }
-.right-side
+.contact-info
 {
     flex:1;
     order:2;
+    font-size: 12px;
 }
-.h1
+.section-heading
 {
     text-align:center;
     padding:10px;
     margin:0px;
+    font-size: 20px;
 }
-.p
+.text-block
 {
     padding-left:20px;
 }
@@ -109,22 +249,87 @@
     display:flex;
     justify-content:space-between;
     align-items:center;
+    justify-content:flex-start;
+    align-items:flex-start;
+    gap: 70px;
+    
 }
-.left
+.story-text
 {
+    flex:1;
     order:2;
+    font-size: 15px;
+    font-size: 14px;
+    padding-top:20px;
+    padding-left: 20px;
 }
-.right
+.story-heading
 {
     order:1;
     padding-left: 20px;
+    font-size: 20px;
+    flex-shrink: 0;
+    padding-top:25px;
 }
+
+/* Tablet Screen */
+
+@media screen and (min-width: 769px) and (max-width: 1280px) {
+    .container {
+        width:100%;
+        box-sizing: border-box;
+
+    }
+    .about-hero
+    {
+        height:400px;
+        padding: 20px;
+    }
+    .story
+    {
+        flex-direction:row;
+        align-items:center;
+        
+    }
+    .values-grid
+    {
+        flex-direction:row;
+        gap: 10px;
+    }
+    .feature-card
+    {
+        width:30%;
+        box-sizing:border-box;
+    }
+    .contact-wrapper
+    {
+        flex-direction:row;
+        gap: 10px;
+    }
+    .contact-form-box
+    {
+        margin: 15px;
+    }
+    .contact-info
+    {
+        padding: 15px;
+    }
+    .value-icon
+    {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+/* Mobile Screen */
+
 @media screen and (max-width: 768px) {
     .container {
         width:100%;
+        box-sizing: border-box;
 
     }
-    .div
+    .about-hero
     {
         height:auto;
         padding: 20px;
@@ -133,32 +338,190 @@
     {
         flex-direction:column;
         align-items:center;
+        
     }
-    .div1
+    .values-grid
     {
         flex-direction:column;
         gap: 10px;
     }
     .feature-card
     {
-        width:auto;
+        width:100%;
+        box-sizing:border-box;
     }
-    .card
+    .contact-wrapper
     {
         flex-direction:column;
         gap: 10px;
     }
-    .left-side
+    .contact-form-box
     {
         margin: 15px;
     }
-    right-side
+    .contact-info
     {
         padding: 15px;
     }
-    .img1, .img2, .img3
+    .value-icon
     {
         width: 50px;
         height: 50px;
+    }
+}
+
+
+
+
+
+/* Footer Section */
+
+.footer {
+    background-color: #454545;
+    color: #FFFFFF;
+    padding: 30px;
+    margin-top: 30px;
+    font-family: Arial;
+    height: 100%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+/* Footer Brand */
+
+.footer-brand h2 {
+    font-family: Georgia;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.footer-brand p {
+    font-family: Georgia;
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 8px;
+}
+
+/* Footer Headings */
+
+.footer h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Footer Links */
+
+.footer ul {
+    list-style-type: none;
+}
+
+.footer li {
+    margin-bottom: 8px;
+}
+
+.footer a {
+    color: #FFFFFF;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Social Media Icons */
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+}
+
+.footer-social p {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+/* Horizontal Line */
+
+.footer hr {
+    border: 1px solid #999999;
+    margin: 25px 0;
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+/* Tablet Screen */
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+
+    .footer-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .footer-brand {
+        width: 45%;
+        margin-bottom: 15px;
+    }
+
+    .footer h3 {
+        font-size: 16px;
+    }
+
+    .footer a {
+        font-size: 12px;
+    }
+}
+
+/* Mobile Screen */
+
+@media screen and (max-width:768px) {
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-brand {
+        width: 90%;
+        margin-bottom: 15px;
+    }
+
+    .footer h3 {
+        font-size: 16px;
+    }
+
+    .footer a {
+        font-size: 12px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
     }
 }
