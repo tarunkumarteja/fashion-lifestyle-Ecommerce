@@ -180,6 +180,7 @@ nav ul li a:hover {
 }
 .p{
    font-size:14px;
+   color: #ffffff;
 }
 .values-grid
 {
@@ -232,6 +233,7 @@ nav ul li a:hover {
     flex:1;
     order:2;
     font-size: 12px;
+    
 }
 .section-heading
 {
@@ -251,6 +253,7 @@ nav ul li a:hover {
     align-items:center;
     justify-content:flex-start;
     align-items:flex-start;
+    padding: 15px 20px;
     gap: 70px;
     
 }
@@ -258,6 +261,9 @@ nav ul li a:hover {
 {
     flex:1;
     order:2;
+    padding: 0px;
+    margin: 0px;
+    flex-shrink:1;
     font-size: 15px;
     font-size: 14px;
     padding-top:20px;
@@ -266,6 +272,7 @@ nav ul li a:hover {
 .story-heading
 {
     order:1;
+    min-width:0;
     padding-left: 20px;
     font-size: 20px;
     flex-shrink: 0;
@@ -332,18 +339,32 @@ nav ul li a:hover {
     .about-hero
     {
         height:auto;
-        padding: 20px;
+        padding: 15px;
     }
     .story
     {
         flex-direction:column;
         align-items:center;
+        height:auto;
+        gap: 10px;
         
+    }
+    .story p{
+
+        margin:0px;
+        padding:0px;
+        text-align:center;
+        height: auto;
+        min-height:0;
+        width: 100%;
+        box-sizing: border-box;
+        
+
     }
     .values-grid
     {
         flex-direction:column;
-        gap: 10px;
+        gap: 5px;
     }
     .feature-card
     {
