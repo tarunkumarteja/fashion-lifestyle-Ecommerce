@@ -213,7 +213,11 @@ nav ul li a:hover {
 .hero-image img {
     width: 100%;
     height: 500px;
+<<<<<<< HEAD:homepage.css
     object-fit: full;
+=======
+    object-fit: cover;
+>>>>>>> 29e13fb8c66b118a38bf3a3f7b27596a6aa76199:index.css
 }
 
 .hero-section button:hover {
