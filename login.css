@@ -1,4 +1,3 @@
-
 body {
     margin: 0;
     font-family: Arial;
@@ -8,7 +7,8 @@ body {
 
 header {
     text-align: center;
-    padding: 25px;
+    padding: 25px 15px 10px 15px;
+    box-sizing: border-box;
 }
 
 header h2 {
@@ -21,18 +21,24 @@ header h2 {
 .login-container {
     width: 380px;
     background-color: #FFFFFF;
-    margin: 40px auto;
-    padding: 40px;
-    border-radius: 8px;
+    margin: 20px auto 40px auto;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.login-form {
+    border: 1px solid #999999;
+    padding: 35px 30px 30px 30px;
     text-align: center;
-    box-shadow: 0 2px 10px #ddd;
+    box-sizing: border-box;
 }
 
 .login-form h1 {
-    font-size: 30px;
-    margin-bottom: 10px;
+    font-size: 28px;
+    margin: 0 0 10px 0;
     color: #222222;
     font-family: Georgia;
+    text-align: center;
 }
 
 .login-form p {
@@ -42,24 +48,24 @@ header h2 {
 }
 
 .login-form .description {
-    margin-bottom: 30px;
+    margin-bottom: 25px;
     text-align: center;
 }
 
 .input-title {
     text-align: left;
     font-size: 14px;
-    margin-bottom: 8px;
+    margin-bottom: 7px;
     color: #454545;
     font-family: Arial;
 }
 
 .login-form input {
     width: 100%;
-    padding: 13px;
-    margin-bottom: 18px;
+    padding: 12px;
+    margin-bottom: 16px;
     border: 1px solid #D6C7B2;
-    border-radius: 5px;
+    border-radius: 3px;
     background-color: #FFFCF8;
     font-size: 14px;
     box-sizing: border-box;
@@ -68,6 +74,7 @@ header h2 {
 
 .login-form input:focus {
     border-color: #222222;
+    outline: none;
 }
 
 .login-form button {
@@ -78,7 +85,7 @@ header h2 {
     border: none;
     border-radius: 5px;
     font-size: 15px;
-    margin-top: 10px;
+    margin-top: 8px;
     font-family: Arial;
 }
 
@@ -87,7 +94,8 @@ header h2 {
 }
 
 .login-form button + p {
-    margin-top: 25px;
+    margin-top: 20px;
+    margin-bottom: 0;
     font-size: 13px;
     color: #666666;
     text-align: center;
@@ -106,59 +114,48 @@ header h2 {
     text-decoration: underline;
 }
 
-@media screen and (min-width: 992px) {
-
+@media screen and (max-width: 1024px) and (min-width: 601px) {
     .login-container {
-        width: 380px;
-        padding: 40px;
+        width: 420px;
+        margin: 20px auto 30px auto;
+        padding: 15px;
     }
-
-    header h2 {
-        font-size: 28px;
-    }
-
-    .login-form h1 {
-        font-size: 30px;
-    }
-
-}
-
-@media screen and (min-width: 576px) and (max-width: 991px) {
-
-    .login-container {
-        width: 65%;
-        padding: 35px;
-        box-sizing: border-box;
-    }
-
     header h2 {
         font-size: 26px;
     }
-
-    .login-form h1 {
-        font-size: 28px;
+    .login-form {
+        padding: 32px 28px;
     }
-
 }
 
-@media screen and (max-width: 575px) {
-
-    .login-container {
-        width: 90%;
-        padding: 25px;
-        box-sizing: border-box;
-    }
-
+@media screen and (max-width: 600px) {
     header {
-        padding: 20px;
+        padding: 28px 15px 12px 15px;
+        text-align: center;
     }
-
     header h2 {
         font-size: 24px;
+        text-align: center;
     }
-
+    .login-container {
+        width: calc(100% - 30px);
+        max-width: 420px;
+        padding: 15px;
+        margin: 0 auto 20px auto;
+        box-sizing: border-box;
+    }
+    .login-form {
+        padding: 28px 20px 24px 20px;
+    }
     .login-form h1 {
-        font-size: 26px;
+        font-size: 25px;
+        text-align: center;
     }
-
+    .login-form .description {
+        margin-bottom: 20px;
+    }
+    .login-form input {
+        padding: 11px;
+        margin-bottom: 14px;
+    }
 }
