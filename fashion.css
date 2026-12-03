@@ -164,7 +164,9 @@ nav ul li a:hover {
 
 
 
-
+* {
+    font-family: Arial, Georgia, sans-serif;
+}
 
 
 
@@ -720,3 +722,66 @@ nav ul li a:hover {
         gap: 10px;
     }
 }
+
+
+
+/* @media (max-width: 768px) {
+    * {
+        outline: 1px solid red;
+    }
+} */
+
+
+
+
+
+
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .mens-container,
+    .womens-container,
+    .kids-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .mens-section,
+    .womens-section,
+    .kids-section {
+        padding: 20px 15px;
+    }
+
+    .fashion-categories {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .fashion-banner {
+        padding: 20px;
+        height: 400px;
+    }
+
+    .lifestyle-banner {
+        padding: 20px;
+    }
+
+    .mens-card img,
+    .womens-card img,
+    .kids-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+}
+

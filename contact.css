@@ -268,9 +268,62 @@ nav ul li a:hover {
     flex-shrink: 0;
     padding-top:25px;
 }
+
+/* Tablet Screen */
+
+@media screen and (min-width: 769px) and (max-width: 1280px) {
+    .container {
+        width:100%;
+        box-sizing: border-box;
+
+    }
+    .about-hero
+    {
+        height:400px;
+        padding: 20px;
+    }
+    .story
+    {
+        flex-direction:row;
+        align-items:center;
+        
+    }
+    .values-grid
+    {
+        flex-direction:row;
+        gap: 10px;
+    }
+    .feature-card
+    {
+        width:30%;
+        box-sizing:border-box;
+    }
+    .contact-wrapper
+    {
+        flex-direction:row;
+        gap: 10px;
+    }
+    .contact-form-box
+    {
+        margin: 15px;
+    }
+    .contact-info
+    {
+        padding: 15px;
+    }
+    .value-icon
+    {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+/* Mobile Screen */
+
 @media screen and (max-width: 768px) {
     .container {
         width:100%;
+        box-sizing: border-box;
 
     }
     .about-hero
@@ -291,7 +344,8 @@ nav ul li a:hover {
     }
     .feature-card
     {
-        width:auto;
+        width:100%;
+        box-sizing:border-box;
     }
     .contact-wrapper
     {
