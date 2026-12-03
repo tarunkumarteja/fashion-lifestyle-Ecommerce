@@ -1,3 +1,4 @@
+
 body {
     margin: 0;
     font-family: Arial;
@@ -105,12 +106,51 @@ header h2 {
     text-decoration: underline;
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (min-width: 992px) {
 
     .login-container {
-        width: 85%;
+        width: 380px;
+        padding: 40px;
+    }
+
+    header h2 {
+        font-size: 28px;
+    }
+
+    .login-form h1 {
+        font-size: 30px;
+    }
+
+}
+
+@media screen and (min-width: 576px) and (max-width: 991px) {
+
+    .login-container {
+        width: 65%;
+        padding: 35px;
+        box-sizing: border-box;
+    }
+
+    header h2 {
+        font-size: 26px;
+    }
+
+    .login-form h1 {
+        font-size: 28px;
+    }
+
+}
+
+@media screen and (max-width: 575px) {
+
+    .login-container {
+        width: 90%;
         padding: 25px;
         box-sizing: border-box;
+    }
+
+    header {
+        padding: 20px;
     }
 
     header h2 {
