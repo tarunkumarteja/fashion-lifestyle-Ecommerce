@@ -1,4 +1,13 @@
 
+
+/* Common CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 /* Header */
 
 .header {
@@ -39,7 +48,7 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
-/* Search and Login */
+/* Search and Login Container */
 
 .nav-right {
     display: flex;
@@ -82,7 +91,7 @@ nav ul li a:hover {
 
 /* Tablet Screen */
 
-@media screen and (min-width:768px) and (max-width:1024px) {
+@media screen and (min-width: 768px) and (max-width: 1024px) {
 
     .header {
         padding: 10px 15px;
@@ -93,13 +102,13 @@ nav ul li a:hover {
         width: 130px;
     }
 
-    .nav ul {
+    nav ul {
         gap: 15px;
         flex-wrap: wrap;
         justify-content: center;
     }
 
-    .nav ul li a {
+    nav ul li a {
         font-size: 14px;
     }
 
@@ -121,7 +130,7 @@ nav ul li a:hover {
 
 /* Mobile Screen */
 
-@media screen and (max-width:768px) {
+@media screen and (max-width: 767px) {
 
     .header {
         flex-direction: column;
@@ -132,13 +141,13 @@ nav ul li a:hover {
         width: 130px;
     }
 
-    .nav ul {
+    nav ul {
         flex-wrap: wrap;
         justify-content: center;
         gap: 10px;
     }
 
-    .nav ul li a {
+    nav ul li a {
         font-size: 14px;
     }
 
@@ -158,6 +167,7 @@ nav ul li a:hover {
         font-size: 12px;
     }
 }
+
 
 
 

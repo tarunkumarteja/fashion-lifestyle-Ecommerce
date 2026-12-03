@@ -203,11 +203,13 @@ nav ul li a:hover {
     font-family: Georgia;
     font-size: 40px;
     color: #ffffff;
+    margin: 10px;
 }
 
 .banner-content p {
     font-size: 18px;
     color: #ffffff;
+    margin: 20px;
 }
 
 .banner-content a {
