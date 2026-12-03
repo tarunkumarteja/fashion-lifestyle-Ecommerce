@@ -96,12 +96,10 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
-<<<<<<< HEAD
 
 /* ============================= */
 /* NAVIGATION */
 /* ============================= */
-=======
 /* Tablet Screen */
 
 @media screen and (min-width:768px) and (max-width:1024px) {
@@ -182,7 +180,6 @@ nav ul li a:hover {
 }
 
 
->>>>>>> 08cb89f7e2c747264db56134869ab78ef6ef4296
 
 .nav {
     height: 100px;
@@ -211,7 +208,6 @@ nav ul li a:hover {
     align-items: center;
     text-align: center;
     color: #ffffff;
-<<<<<<< HEAD
 
     height: 500px;
     width: 100%;
@@ -245,13 +241,11 @@ nav ul li a:hover {
         height: 180px;
         background-size: contain;
     }
-=======
     height: 500px;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-image: url("images/shopping\ cart.jpeg");
->>>>>>> 08cb89f7e2c747264db56134869ab78ef6ef4296
 }
 
 h1 {
@@ -389,7 +383,6 @@ img {
     cursor: pointer;
 }
 
-<<<<<<< HEAD
 
 /* ============================= */
 /* FOOTER SECTION */
@@ -427,7 +420,6 @@ img {
 }
 
 /* Footer Headings */
-=======
 @media screen and (min-width: 769px) {
 
     .cart-items {
@@ -445,7 +437,6 @@ img {
     .cart-total {
         width: 30%;
     }
->>>>>>> 08cb89f7e2c747264db56134869ab78ef6ef4296
 
 .footer h3 {
     font-size: 18px;
@@ -837,7 +828,6 @@ img {
         width: 100%;
     }
 
-<<<<<<< HEAD
     .footer-brand h2 {
         font-size: 26px;
     }
@@ -875,12 +865,6 @@ img {
     }
 
 }
-
-
-/* ===================================== */
-/* SMALL MOBILE RESPONSIVE */
-/* Screen: 480px and below */
-/* ===================================== */
 
 @media screen and (max-width: 480px) {
 
@@ -934,7 +918,6 @@ img {
 
     .footer-bottom p {
         font-size: 11px;
-=======
 }
 
 
@@ -1040,7 +1023,6 @@ img {
     .footer-container {
         flex-wrap: wrap;
         justify-content: center;
->>>>>>> 08cb89f7e2c747264db56134869ab78ef6ef4296
     }
 
     .footer-brand {
@@ -1091,3 +1073,4 @@ img {
     }
 }
 
+}}
