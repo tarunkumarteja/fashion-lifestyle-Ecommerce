@@ -3,16 +3,11 @@
     font-family: Georgia;
 }
     
-
-/* Common CSS */
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
-/* Header */
 
 .header {
     display: flex;
@@ -26,14 +21,10 @@
     z-index: 1000;
 }
 
-/* Logo */
-
 .logo {
     width: 180px;
     height: auto;
 }
-
-/* Navigation Links */
 
 nav ul {
     display: flex;
@@ -52,15 +43,11 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
-/* Search and Login Container */
-
 .nav-right {
     display: flex;
     align-items: center;
     gap: 15px;
 }
-
-/* Search Button */
 
 .search-btn {
     background-color: #FFFFFF;
@@ -77,8 +64,6 @@ nav ul li a:hover {
     text-decoration: none;
 }
 
-/* Login Button */
-
 .login-btn {
     background-color: #555555;
     color: #FFFFFF;
@@ -92,8 +77,6 @@ nav ul li a:hover {
 .login-btn:hover {
     text-decoration: underline;
 }
-
-/* Tablet Screen */
 
 @media screen and (min-width: 768px) and (max-width: 1024px) {
 
@@ -131,8 +114,6 @@ nav ul li a:hover {
         font-size: 12px;
     }
 }
-
-/* Mobile Screen */
 
 @media screen and (max-width: 767px) {
 
@@ -172,11 +153,6 @@ nav ul li a:hover {
     }
 }
 
-
-
-
-/* Lifestyle Banner */
-
 .lifestyle-banner {
     height: 600px;
     width: 95%;
@@ -185,10 +161,8 @@ nav ul li a:hover {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     display: flex;
     align-items: center;
-
     padding-left: 70px;
 }
 
@@ -226,9 +200,6 @@ nav ul li a:hover {
     background-color: #222222;
 }
 
-
-/* Shop by Category */
-
 .category-section {
     padding: 35px 30px;
     background-color: #FFFFFF;
@@ -242,33 +213,21 @@ nav ul li a:hover {
     margin-bottom: 25px;
 }
 
-
-/* Category Container */
-
 .category-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
 
-
-/* Category Cards */
-
 .category-card {
     display: flex;
     flex-direction: column;
     align-items: center;
-
     background-color: #F5F5F5;
-
     padding: 15px;
     border-radius: 10px;
-
     transition: all 0.3s ease;
 }
-
-
-/* Category Images */
 
 .category-card img {
     width: 100%;
@@ -276,9 +235,6 @@ nav ul li a:hover {
     object-fit: cover;
     border-radius: 8px;
 }
-
-
-/* Category Text */
 
 .category-card h3 {
     font-family: Georgia;
@@ -300,17 +256,11 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
-
-/* Category Hover Effect */
-
 .category-card:hover {
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
     border-radius: 15px;
     transform: translateY(-5px);
 }
-
-
-/* Product Section */
 
 .product-section {
     padding: 35px 30px;
@@ -326,35 +276,22 @@ nav ul li a:hover {
     margin-bottom: 25px;
 }
 
-
-/* Product Container */
-
 .product-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 25px;
 }
 
-
-/* Product Cards */
-
 .product-card {
     display: flex;
     flex-direction: column;
     align-items: center;
-
     background-color: #FFFFFF;
-
     padding: 15px;
     border-radius: 10px;
-
     text-align: center;
-
     transition: all 0.3s ease;
 }
-
-
-/* Product Images */
 
 .product-card img {
     width: 100%;
@@ -362,9 +299,6 @@ nav ul li a:hover {
     object-fit: cover;
     border-radius: 8px;
 }
-
-
-/* Product Text */
 
 .product-card h3 {
     font-family: Georgia;
@@ -386,21 +320,13 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
-
-/* Product Hover Effect */
-
 .product-card:hover {
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
     border-radius: 15px;
     transform: translateY(-5px);
 }
 
-
-/* Tablet Screen */
-
 @media screen and (min-width: 768px) and (max-width: 1024px) {
-
-    /* Lifestyle Banner */
 
     .lifestyle-banner {
         width: 100%;
@@ -421,9 +347,6 @@ nav ul li a:hover {
     .banner-content p {
         font-size: 16px;
     }
-
-
-    /* Category Section */
 
     .category-section {
         padding: 25px 20px;
@@ -446,9 +369,6 @@ nav ul li a:hover {
         font-size: 18px;
     }
 
-
-    /* Product Section */
-
     .product-section {
         padding: 25px 20px;
     }
@@ -469,12 +389,7 @@ nav ul li a:hover {
     .product-card h3 {
         font-size: 17px;
     }
-
-
-
 }
-
-/* Mobile Screen */
 
 @media screen and (max-width: 767px) {
 
@@ -505,9 +420,6 @@ nav ul li a:hover {
         font-size: 13px;
     }
 
-
-    /* Category Section */
-
     .category-section {
         padding: 20px 15px;
     }
@@ -536,9 +448,6 @@ nav ul li a:hover {
     .category-card p {
         font-size: 13px;
     }
-
-
-    /* Product Section */
 
     .product-section {
         padding: 20px 15px;
@@ -572,30 +481,7 @@ nav ul li a:hover {
     .product-card a {
         font-size: 12px;
     }
-
-
-
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* Footer */
 
 .footer {
     background-color: #333333;
@@ -615,17 +501,6 @@ nav ul li a:hover {
     margin-top: 10px;
 }
 
-
-
-
-
-
-
-
-
-
-/* Footer Section */
-
 .footer {
     background-color: #454545;
     color: #FFFFFF;
@@ -642,8 +517,6 @@ nav ul li a:hover {
     gap: 30px;
 }
 
-/* Footer Brand */
-
 .footer-brand h2 {
     font-family: Georgia;
     font-size: 32px;
@@ -657,15 +530,11 @@ nav ul li a:hover {
     margin-top: 8px;
 }
 
-/* Footer Headings */
-
 .footer h3 {
     font-size: 18px;
     font-weight: bold;
     margin-bottom: 15px;
 }
-
-/* Footer Links */
 
 .footer ul {
     list-style-type: none;
@@ -685,8 +554,6 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
-/* Social Media Icons */
-
 .social-icons {
     display: flex;
     align-items: center;
@@ -703,14 +570,10 @@ nav ul li a:hover {
     margin-top: 15px;
 }
 
-/* Horizontal Line */
-
 .footer hr {
     border: 1px solid #999999;
     margin: 25px 0;
 }
-
-/* Footer Bottom */
 
 .footer-bottom {
     display: flex;
@@ -718,8 +581,6 @@ nav ul li a:hover {
     align-items: center;
     font-size: 13px;
 }
-
-/* Tablet Screen */
 
 @media screen and (min-width:768px) and (max-width:1024px) {
 
@@ -741,8 +602,6 @@ nav ul li a:hover {
         font-size: 12px;
     }
 }
-
-/* Mobile Screen */
 
 @media screen and (max-width:768px) {
 
